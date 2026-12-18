@@ -1,0 +1,6 @@
+{
+  "name": "SkillSphere",
+  "description": "SkillSphere – Explore Skills, Build Your Future. An interactive skill development platform for college students to master industry skills, complete real-world projects, and launch careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
